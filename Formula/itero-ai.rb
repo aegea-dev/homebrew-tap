@@ -7,28 +7,28 @@
 class IteroAi < Formula
   desc "Runs a local model for itero, behind the OpenAI API on a Unix socket"
   homepage "https://github.com/aegea-dev/itero"
-  version "0.49.0"
+  version "0.50.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/aegea-dev/itero/releases/download/v#{version}/itero-ai-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "2066b19b9573df8edf9e16b5b0734d7a62e85aa89aa7dce3bc7b8464c5847811"
+      sha256 "93fbee59361e21c046c4c01e44fc25a9d2f3c1e70efd10d88f416739dbbcec4e"
     end
     on_intel do
       url "https://github.com/aegea-dev/itero/releases/download/v#{version}/itero-ai-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "50fc54cb4de28eb68c6f10ae04469e1ddd8fa66f056037d71b6f33157ed6b3de"
+      sha256 "6f3186fe3c8d4605101f56ffd63caf6ae01820274cf2eddb5af71a4700dce834"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/aegea-dev/itero/releases/download/v#{version}/itero-ai-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "22de0c42364702d0e35f4c5b3e49378150eeffb4f710b71a0964358097f3b739"
+      sha256 "72d5b56580587bc1e886d32c806f3b5bf97035f90e3bbbf4883fe3727517da44"
     end
     on_arm do
       url "https://github.com/aegea-dev/itero/releases/download/v#{version}/itero-ai-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b433442c377c29e15f69cd202235ab6e1a79b9a4890fc39b3e1cb943a778f431"
+      sha256 "a0bf0c979aaa0188f000af15a18c6fc5c3418820b4da770e056816a98ee11c68"
     end
   end
 
