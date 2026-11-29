@@ -11,24 +11,24 @@
 class Videre < Formula
   desc "Local-first CLI for photo and video libraries: duplicates, search, faces"
   homepage "https://github.com/aegea-dev/videre"
-  version "0.65.1"
+  version "0.66.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/aegea-dev/videre/releases/download/v#{version}/videre-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "ced448f8273384eb3018a106c9a56172a303a0726df5d5a9f6cba42d83a887b3"
+      sha256 "0608ba899c51c23d61bd77cc8991bad9accd35cb7effd3c168881850cee8b334"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/aegea-dev/videre/releases/download/v#{version}/videre-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a43c3d0b8e5d821cb5087f9890b85bcef97c928d74c72c17e2062ecb645a53d6"
+      sha256 "0fd7c4aef5c3cdd8f4f69b486fc871918115268cde79c3aa6e612e2fb3a71d05"
     end
     on_arm do
       url "https://github.com/aegea-dev/videre/releases/download/v#{version}/videre-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1ce1bf13abe9ac4c002141c827a0e1424e42b84831a27481cc9311f5da3a8117"
+      sha256 "c688c217a624f816bd0e80e5548ecf87a9b4f1145b27f1344128c4207848bf86"
     end
   end
 
