@@ -5,28 +5,28 @@
 class Itero < Formula
   desc "Runs workflows again and again: schedules, events, steps, workers"
   homepage "https://github.com/aegea-dev/itero"
-  version "0.51.0"
+  version "0.51.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/aegea-dev/itero/releases/download/v#{version}/itero-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "1579d494cc7b2c2a4b45b2b0782438ff0c037c79a4008403d8d5dddba61a4938"
+      sha256 "7f1e78ad1d7bfda60699bd40f9b4ccb357185356f57f133d3c8e8d146865fbfb"
     end
     on_intel do
       url "https://github.com/aegea-dev/itero/releases/download/v#{version}/itero-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "84b8f30c9cbfa31593993f92a7b5d6fbc60236ba7a05142596497229b268fb49"
+      sha256 "bbbb2841b0300b38350e437797e2295e86933721e7d6d352647c9f129d2d15eb"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/aegea-dev/itero/releases/download/v#{version}/itero-v#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "31befbc4215772265ec939beb1db047a8d540cba2861d7200e50b453f67271e7"
+      sha256 "3f32589574086759483bb28ea7e156f7ca1c37e9a82294a110f5f0bca67d855c"
     end
     on_arm do
       url "https://github.com/aegea-dev/itero/releases/download/v#{version}/itero-v#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "cce23d451343398644790209a26925e6596d67e6cbc893ba4e56c1e647ccdb43"
+      sha256 "7f5e4cf865a8db38c40d4e6887d8481aec72f6b7afb7028ce82510876d384d2d"
     end
   end
 
